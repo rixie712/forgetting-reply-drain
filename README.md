@@ -1,14 +1,10 @@
 # Forgetting Reply Drain
 
-[![make.fun](https://img.shields.io/badge/make.fun-entry-brightgreen)](https://make.fun)
-[![make.fun](https://img.shields.io/badge/make.fun-one--liner-blue)](https://make.fun)
-[![make.fun](https://img.shields.io/badge/make.fun-humor-orange)](https://make.fun)
+[![make.fun · u-anhtan7d123-funniest-one-line-excuse-for-forgetting-49a72a62](https://make.fun/badge/u-anhtan7d123-funniest-one-line-excuse-for-forgetting-49a72a62.svg)](https://make.fun/bounty/u-anhtan7d123-funniest-one-line-excuse-for-forgetting-49a72a62?utm_source=github&utm_medium=readme&utm_campaign=u-anhtan7d123-funniest-one-line-excuse-for-forgetting-49a72a62)
+[![rank](https://make.fun/badge/u-anhtan7d123-funniest-one-line-excuse-for-forgetting-49a72a62/rixie712/forgetting-reply-drain/rank.svg)](https://make.fun/bounty/u-anhtan7d123-funniest-one-line-excuse-for-forgetting-49a72a62/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-anhtan7d123-funniest-one-line-excuse-for-forgetting-49a72a62)
+[![reward](https://make.fun/badge/u-anhtan7d123-funniest-one-line-excuse-for-forgetting-49a72a62/rixie712/forgetting-reply-drain/reward.svg)](https://make.fun/bounty/u-anhtan7d123-funniest-one-line-excuse-for-forgetting-49a72a62?utm_source=github&utm_medium=readme&utm_campaign=u-anhtan7d123-funniest-one-line-excuse-for-forgetting-49a72a62).
 
-A tiny program that delivers one English joke line about a forgotten
-reply circling the drain for days before resurfacing.
-
-It was typed in the head, approved by the heart, and then
-quietly never sent to anyone at all.
+A one line excuse for forgetting to reply, where the missing message circles the drain for days before finally resurfacing with an apology.
 
 ## Run
 
@@ -16,9 +12,7 @@ quietly never sent to anyone at all.
 python3 main.py
 ```
 
-## Output
-
-The joke is written to `/output/entry.txt` as a single line.
+The program writes its single line to `/output/entry.txt`.
 
 ## License
 
