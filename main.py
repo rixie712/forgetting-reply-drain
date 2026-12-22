@@ -1,4 +1,4 @@
-"""Forgetting-to-reply excuse, first draft after team review.
+"""Forgetting-to-reply excuse, revised after team review.
 The brilliant shower answer and the drain left on read:
 one scene, twist in the last words.
 """
